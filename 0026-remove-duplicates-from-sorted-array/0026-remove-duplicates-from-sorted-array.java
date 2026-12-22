@@ -1,16 +1,11 @@
-import java.util.Set;
-import java.util.TreeSet; 
-
 class Solution {
     public int removeDuplicates(int[] nums) {
-        int n = nums.length;
-        int i=0;
-        for(int j=0; j<n; j++){
-            if(nums[j] != nums[i]){
-                nums[i+1]=nums[j];
-                i++;
+        int index = 1;
+        for (int i = 1; i < nums.length; i++) {
+            if (nums[i] != nums[index - 1]) {
+                nums[index++] = nums[i];
             }
-        }return i+1;
-        
+        }
+        return index;
     }
 }
