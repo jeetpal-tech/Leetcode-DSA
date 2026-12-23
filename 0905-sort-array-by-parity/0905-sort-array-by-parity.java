@@ -1,21 +1,3 @@
-//wrong approach
-// class Solution {
-//     public int[] sortArrayByParity(int[] nums) {
-//         int n=nums.length;
-//         int i=0, j=n-1, k=0;
-//         while(k<n && i<n && j>0){
-//             if(nums[k]%2 == 0){
-//                 nums[k] = nums[i];
-//                 i++;
-//             }else {
-//                 nums[k] = nums[j];
-//                 j--;
-//             }k++;
-//         }
-//         return nums;
-//     }
-// }
-
 class Solution {
     public int[] sortArrayByParity(int[] nums) {
        int n = nums.length;
@@ -33,3 +15,25 @@ class Solution {
 
     }
 }
+
+
+
+
+
+//wrong approach
+// class Solution {
+//     public int[] sortArrayByParity(int[] nums) {
+//         int n=nums.length;
+//         int i=0, j=n-1, k=0;
+//         while(k<n && i<n && j>0){
+//             if(nums[k]%2 == 0){
+//                 nums[k] = nums[i];
+//                 i++;
+//             }else {
+//                 nums[k] = nums[j];
+//                 j--;
+//             }k++;
+//         }
+//         return nums;
+//     }
+// }
